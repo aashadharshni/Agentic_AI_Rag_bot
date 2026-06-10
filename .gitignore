@@ -1,0 +1,11 @@
+.venv/
+data/
+__pycache__/
+**/__pycache__/
+*.pyc
+
+faiss_index/
+
+.env
+.vscode/
+.idea/
